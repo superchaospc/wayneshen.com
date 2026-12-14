@@ -17,8 +17,8 @@
   <link rel="icon" href="favicon.png?v=3.0.3">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3.0.3">
   <link rel="preload" href="kitchen/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="kitchen/shop.css?v=3.1.0">
-  <script src="kitchen/shop.js?v=3.1.0" defer></script>
+  <link rel="stylesheet" href="kitchen/shop.css?v=3.2.0">
+  <script src="kitchen/shop.js?v=3.2.0" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,7 +79,6 @@
         <div class="section-heading">
           <h1 id="shop-title">Kitchen shop</h1>
           <p id="count" aria-live="polite">32 items</p>
-          <p class="shop-intro">The cookware and staples I use on camera.</p>
           <p class="disclosure">As an Amazon Associate I earn from qualifying purchases.</p>
         </div>
         <div class="catalog-controls">
@@ -94,143 +93,146 @@
             <button type="button" aria-pressed="false" data-filter="Tableware">Tableware</button>
             <button type="button" aria-pressed="false" data-filter="Pantry">Pantry</button>
           </div>
+          <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="filters" aria-label="Show all categories" hidden>
+            <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 7.5 5 5 5-5"/></svg>
+          </button>
         </div>
         <div class="grid" id="products">
           <h2 class="group-title" data-category="Cookbooks">Cookbooks</h2>
           <a id="top-seller" class="product" data-category="Cookbooks" href="https://www.amazon.com/dp/1954210477?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="Wayne’s pick. View A Very Chinese Cookbook on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/91MppaXXFyL._SL600_.jpg" alt="A Very Chinese Cookbook" width="600" height="600" loading="eager" decoding="async"></div>
-            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>A Very Chinese Cookbook</h3><p class="spec">100 recipes · Chinese cooking</p><p class="use">My go-to for weekend dumplings.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>A Very Chinese Cookbook</h3><p class="spec">100 recipes · Chinese cooking</p><p class="use">My go-to for weekend dumplings.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Cookbooks" href="https://www.amazon.com/dp/0593233891?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View The Woks of Life on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/91Z3KC7+usL._SL600_.jpg" alt="The Woks of Life" width="600" height="600" loading="eager" decoding="async"></div>
-            <div class="card-copy"><h3>The Woks of Life</h3><p class="spec">Chinese family recipes</p><p class="use">My Cantonese comfort food.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>The Woks of Life</h3><p class="spec">Chinese family recipes</p><p class="use">My Cantonese comfort food.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Cookbooks" href="https://www.amazon.com/dp/0393089045?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Every Grain of Rice on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/71kJDByKL7L._SL600_.jpg" alt="Every Grain of Rice" width="600" height="600" loading="eager" decoding="async"></div>
-            <div class="card-copy"><h3>Every Grain of Rice</h3><p class="spec">Simple Chinese Home Cooking</p><p class="use">Simple greens to pair with rice.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Every Grain of Rice</h3><p class="spec">Simple Chinese Home Cooking</p><p class="use">Simple greens to pair with rice.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Cookbooks" href="https://www.amazon.com/dp/0593139704?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View The Vegan Chinese Kitchen on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/91F26AFHdaL._SL600_.jpg" alt="The Vegan Chinese Kitchen" width="600" height="600" loading="eager" decoding="async"></div>
-            <div class="card-copy"><h3>The Vegan Chinese Kitchen</h3><p class="spec">Plant-based cooking · Hardcover</p><p class="use">Try the tofu and mushroom dishes.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>The Vegan Chinese Kitchen</h3><p class="spec">Plant-based cooking · Hardcover</p><p class="use">Try the tofu and mushroom dishes.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <h2 class="group-title" data-category="Pans">Pans</h2>
           <a class="product" data-category="Pans" href="https://www.amazon.com/dp/B086PHS2V8?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="Wayne’s pick. View Nonstick omelet pan on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/61b-tqU2xoL._SL600_.jpg" alt="Nonstick omelet pan" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>Nonstick omelet pan</h3><p class="spec">9.5 in · Skillet</p><p class="use">Scallion omelets slide right out.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>Nonstick omelet pan</h3><p class="spec">9.5 in · Skillet</p><p class="use">Scallion omelets slide right out.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Pans" href="https://www.amazon.com/dp/B0CWS6XHJJ?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Carbon steel wok with lid on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/91G1J7JMeYL._SL600_.jpg" alt="Carbon steel wok with lid" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Carbon steel wok with lid</h3><p class="spec">13 in · Carbon steel</p><p class="use">I toss greens, then steam the stems.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Carbon steel wok with lid</h3><p class="spec">13 in · Carbon steel</p><p class="use">I toss greens, then steam the stems.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Pans" href="https://www.amazon.com/dp/B084DQYNNM?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Flat-bottom carbon steel wok on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/61XsTwS35UL._SL600_.jpg" alt="Flat-bottom carbon steel wok" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Flat-bottom carbon steel wok</h3><p class="spec">13.5 in · Pre-seasoned</p><p class="use">My wok for beef and broccoli.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Flat-bottom carbon steel wok</h3><p class="spec">13.5 in · Pre-seasoned</p><p class="use">My wok for beef and broccoli.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Pans" href="https://www.amazon.com/dp/B00EXLOVU2?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Nonstick frying pan with lid on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/71Rmusln00L._SL600_.jpg" alt="Nonstick frying pan with lid" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Nonstick frying pan with lid</h3><p class="spec">12 in · Hard-anodized</p><p class="use">I brown dumplings before steaming.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Nonstick frying pan with lid</h3><p class="spec">12 in · Hard-anodized</p><p class="use">I brown dumplings before steaming.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <h2 class="group-title" data-category="Knives">Knives</h2>
           <a class="product" data-category="Knives" href="https://www.amazon.com/dp/B07QF7ZXQ8?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="Wayne’s pick. View Chinese vegetable cleaver on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/61pmc1duJeL._SL600_.jpg" alt="Chinese vegetable cleaver" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>Chinese vegetable cleaver</h3><p class="spec">8 in · Stainless steel</p><p class="use">I shred napa cabbage for the wok.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>Chinese vegetable cleaver</h3><p class="spec">8 in · Stainless steel</p><p class="use">I shred napa cabbage for the wok.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Knives" href="https://www.amazon.com/dp/B0061SWLKW?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Fruit paring knife on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/618o9dLyEYL._SL600_.jpg" alt="Fruit paring knife" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Fruit paring knife</h3><p class="spec">3.25 in · Straight edge</p><p class="use">Just right for peeling pears.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Fruit paring knife</h3><p class="spec">3.25 in · Straight edge</p><p class="use">Just right for peeling pears.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Knives" href="https://www.amazon.com/dp/B008M5U1C2?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View All-purpose chef’s knife on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/41Xx3Xy7NhL._SL600_.jpg" alt="All-purpose chef’s knife" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>All-purpose chef’s knife</h3><p class="spec">8 in · Fibrox handle</p><p class="use">I mince ginger and slice scallions.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>All-purpose chef’s knife</h3><p class="spec">8 in · Fibrox handle</p><p class="use">I mince ginger and slice scallions.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Knives" href="https://www.amazon.com/dp/B07VLW8677?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Meat slicing knife on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/81bV4GT5Y8L._SL600_.jpg" alt="Meat slicing knife" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Meat slicing knife</h3><p class="spec">12 in · German steel</p><p class="use">For paper-thin slices of char siu.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Meat slicing knife</h3><p class="spec">12 in · German steel</p><p class="use">For paper-thin slices of char siu.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <h2 class="group-title" data-category="Steamers">Steamers</h2>
           <a class="product" data-category="Steamers" href="https://www.amazon.com/dp/B0001VQIYU?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="Wayne’s pick. View Bamboo steamer on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/61I71mz20PL._SL600_.jpg" alt="Bamboo steamer" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>Bamboo steamer</h3><p class="spec">10 in · Two tiers</p><p class="use">Space out bao and dumplings.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>Bamboo steamer</h3><p class="spec">10 in · Two tiers</p><p class="use">Space out bao and dumplings.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Steamers" href="https://www.amazon.com/dp/B08B39WLZ7?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Bamboo steamer set with liners on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/71l-PTWoEqL._SL600_.jpg" alt="Bamboo steamer set with liners" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Bamboo steamer set with liners</h3><p class="spec">10 in · Two tiers</p><p class="use">I stack two tiers of bao.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Bamboo steamer set with liners</h3><p class="spec">10 in · Two tiers</p><p class="use">I stack two tiers of bao.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Steamers" href="https://www.amazon.com/dp/B00MHP4GWO?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Aluminum steamer pot on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/61-TdsJ8tlL._SL600_.jpg" alt="Aluminum steamer pot" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Aluminum steamer pot</h3><p class="spec">10 qt · Glass lid</p><p class="use">Fish with ginger and scallions.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Aluminum steamer pot</h3><p class="spec">10 qt · Glass lid</p><p class="use">Fish with ginger and scallions.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Steamers" href="https://www.amazon.com/dp/B0BFJLLTPP?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Aluminum steamer pot set on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/71tUwtrD8ML._SL600_.jpg" alt="Aluminum steamer pot set" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Aluminum steamer pot set</h3><p class="spec">28 qt + 10 qt · Two pots</p><p class="use">I use the big pot for steamed buns.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Aluminum steamer pot set</h3><p class="spec">28 qt + 10 qt · Two pots</p><p class="use">I use the big pot for steamed buns.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <h2 class="group-title" data-category="Air fryers">Air fryers</h2>
           <a class="product" data-category="Air fryers" href="https://www.amazon.com/dp/B0CS3V8M9H?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="Wayne’s pick. View XL air fryer on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/61TH-Ig6i-L._SL600_.jpg" alt="XL air fryer" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>XL air fryer</h3><p class="spec">6.5 qt · Six functions</p><p class="use">One layer of wings for crisp skin.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>XL air fryer</h3><p class="spec">6.5 qt · Six functions</p><p class="use">One layer of wings for crisp skin.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Air fryers" href="https://www.amazon.com/dp/B0CNY1F31S?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Compact air fryer on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/71Ld+1SBc5L._SL600_.jpg" alt="Compact air fryer" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Compact air fryer</h3><p class="spec">4 qt · Hi-Fry setting</p><p class="use">I reheat a few dumplings for lunch.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Compact air fryer</h3><p class="spec">4 qt · Hi-Fry setting</p><p class="use">I reheat a few dumplings for lunch.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Air fryers" href="https://www.amazon.com/dp/B0C33CHG99?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View TurboBlaze air fryer on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/81H3kLVolPL._SL600_.jpg" alt="TurboBlaze air fryer" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>TurboBlaze air fryer</h3><p class="spec">6 qt · Nine functions</p><p class="use">A dusting of starch crisps up tofu.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>TurboBlaze air fryer</h3><p class="spec">6 qt · Nine functions</p><p class="use">A dusting of starch crisps up tofu.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Air fryers" href="https://www.amazon.com/dp/B0CYJDVT31?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Slim basket air fryer on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/61w9+nXxwlL._SL600_.jpg" alt="Slim basket air fryer" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Slim basket air fryer</h3><p class="spec">4 qt · Ceramic coating</p><p class="use">I roast beans while the rice cooks.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Slim basket air fryer</h3><p class="spec">4 qt · Ceramic coating</p><p class="use">I roast beans while the rice cooks.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <h2 class="group-title" data-category="Prep tools">Prep tools</h2>
           <a class="product" data-category="Prep tools" href="https://www.amazon.com/dp/B0FH6YL3XC?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="Wayne’s pick. View Bamboo cutting boards with stand on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/91xky+JYmZL._SL600_.jpg" alt="Bamboo cutting boards with stand" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>Bamboo cutting boards with stand</h3><p class="spec">Reversible bamboo boards</p><p class="use">One board for ginger, one for meat.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>Bamboo cutting boards with stand</h3><p class="spec">Reversible bamboo boards</p><p class="use">One board for ginger, one for meat.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Prep tools" href="https://www.amazon.com/dp/B071D8R93Y?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Stainless steel spider skimmer on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/71tYmHz-YDL._SL600_.jpg" alt="Stainless steel spider skimmer" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Stainless steel spider skimmer</h3><p class="spec">5.4 in · Wire basket</p><p class="use">Lift and drain hot dumplings.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Stainless steel spider skimmer</h3><p class="spec">5.4 in · Wire basket</p><p class="use">Lift and drain hot dumplings.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Prep tools" href="https://www.amazon.com/dp/B01DF4L5OC?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Rice washing bowl on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/71e+ivOlQmL._SL600_.jpg" alt="Rice washing bowl" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Rice washing bowl</h3><p class="spec">3 qt · Side drain</p><p class="use">I tip the bowl to drain the rice.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Rice washing bowl</h3><p class="spec">3 qt · Side drain</p><p class="use">I tip the bowl to drain the rice.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Prep tools" href="https://www.amazon.com/dp/B0GJ5CXFTB?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Stainless steel turners on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/71N5iyl5OjL._SL600_.jpg" alt="Stainless steel turners" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Stainless steel turners</h3><p class="spec">2 pieces · Solid and slotted</p><p class="use">I use these for scallion pancakes.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Stainless steel turners</h3><p class="spec">2 pieces · Solid and slotted</p><p class="use">I use these for scallion pancakes.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <h2 class="group-title" data-category="Tableware">Tableware</h2>
           <a class="product" data-category="Tableware" href="https://www.amazon.com/dp/B07JRGRRBX?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="Wayne’s pick. View Reusable fiberglass chopsticks on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/61MoqADBaHL._SL600_.jpg" alt="Reusable fiberglass chopsticks" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>Reusable fiberglass chopsticks</h3><p class="spec">9.5 in · 10 black pairs</p><p class="use">I set out a spare pair for sharing.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>Reusable fiberglass chopsticks</h3><p class="spec">9.5 in · 10 black pairs</p><p class="use">I set out a spare pair for sharing.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Tableware" href="https://www.amazon.com/dp/B0CB63FRP8?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Ceramic wonton soup spoons on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/811l41Gf7eL._SL600_.jpg" alt="Ceramic wonton soup spoons" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Ceramic wonton soup spoons</h3><p class="spec">6.5 in · Ceramic</p><p class="use">A wonton and broth in one bite.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Ceramic wonton soup spoons</h3><p class="spec">6.5 in · Ceramic</p><p class="use">A wonton and broth in one bite.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Tableware" href="https://www.amazon.com/dp/B07WG7C887?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Porcelain rice bowls on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/61ugcGMBFLL._SL600_.jpg" alt="Porcelain rice bowls" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Porcelain rice bowls</h3><p class="spec">10 fl oz · Set of 12</p><p class="use">I fill one with chopped scallions.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Porcelain rice bowls</h3><p class="spec">10 fl oz · Set of 12</p><p class="use">I fill one with chopped scallions.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Tableware" href="https://www.amazon.com/dp/B000UF0L18?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Bamboo rice paddle on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/61hS0iENc8L._SL600_.jpg" alt="Bamboo rice paddle" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Bamboo rice paddle</h3><p class="spec">9 in · Bamboo</p><p class="use">I fluff the rice before serving.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Bamboo rice paddle</h3><p class="spec">9 in · Bamboo</p><p class="use">I fluff the rice before serving.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <h2 class="group-title" data-category="Pantry">Pantry</h2>
           <a class="product" data-category="Pantry" href="https://www.amazon.com/dp/B002HMN6SC?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="Wayne’s pick. View Roasted sesame oil on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/41UcPu-agsL._SL600_.jpg" alt="Roasted sesame oil" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>Roasted sesame oil</h3><p class="spec">11 fl oz</p><p class="use">A few drops in my wonton soup.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><span class="top-seller-label">Wayne’s pick</span><h3>Roasted sesame oil</h3><p class="spec">11 fl oz</p><p class="use">A few drops in my wonton soup.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Pantry" href="https://www.amazon.com/dp/B01I4CVE8C?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Superior dark soy sauce on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/71HJYXJ+O6L._SL600_.jpg" alt="Superior dark soy sauce" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Superior dark soy sauce</h3><p class="spec">16.9 fl oz · Plastic bottle</p><p class="use">For rich color in braised pork.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Superior dark soy sauce</h3><p class="spec">16.9 fl oz · Plastic bottle</p><p class="use">For rich color in braised pork.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Pantry" href="https://www.amazon.com/dp/B07F7MXPWD?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Chinkiang black rice vinegar on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/81wwbvtIuiL._SL600_.jpg" alt="Chinkiang black rice vinegar" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Chinkiang black rice vinegar</h3><p class="spec">16.9 oz · Aged 3 years</p><p class="use">I add ginger for a dumpling dip.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Chinkiang black rice vinegar</h3><p class="spec">16.9 oz · Aged 3 years</p><p class="use">I add ginger for a dumpling dip.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
           <a class="product" data-category="Pantry" href="https://www.amazon.com/dp/B007DMV732?tag=weichaoshen-20" rel="sponsored noopener" target="_blank" aria-label="View Chicken flavor soup base on Amazon (opens in a new tab)">
             <div class="studio"><img src="https://m.media-amazon.com/images/I/61tje7Z-L6L._SL600_.jpg" alt="Chicken flavor soup base" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="card-copy"><h3>Chicken flavor soup base</h3><p class="spec">Granulated seasoning</p><p class="use">My shortcut to wonton broth.</p><span class="cta" aria-hidden="true"><span>View</span><span class="cta-arrow">↗</span></span></div>
+            <div class="card-copy"><h3>Chicken flavor soup base</h3><p class="spec">Granulated seasoning</p><p class="use">My shortcut to wonton broth.</p><span class="cta" aria-hidden="true">View details <span class="cta-arrow">↗</span></span></div>
           </a>
         </div>
         <div id="empty" hidden>
