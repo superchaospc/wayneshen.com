@@ -113,13 +113,14 @@ footer .socials { color: var(--cream); }
   .disclosure { width: 100%; margin: 0; }
   .catalog-controls.has-overflow::after { content: ""; position: absolute; inset: 0 44px 0 auto; width: 24px; background: linear-gradient(to right, transparent, var(--cream)); pointer-events: none; }
   .catalog-controls.has-overflow #filters { padding-right: 24px; scroll-padding-right: 24px; }
-  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   footer .wrap { flex-direction: column; text-align: center; }
 }
 @media (max-width: 760px) {
   html { scroll-padding-top: 56px; }
   header { position: static; }
   .wrap { width: calc(100% - 32px); }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .masthead { display: grid; grid-template-columns: 1fr auto; height: auto; padding-block: 7px 10px; row-gap: 7px; }
   header form { grid-column: 1 / -1; width: 100%; order: 1; }
   input { height: 44px; font-size: 16px; }
